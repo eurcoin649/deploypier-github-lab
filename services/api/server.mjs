@@ -1,5 +1,5 @@
 import http from 'node:http';
-const revision=2;
+const revision=1;
 http.createServer((req,res)=>{
  res.setHeader('content-type','application/json; charset=utf-8');
  if(req.url==='/health'){res.end(JSON.stringify({ok:true}));return;}
