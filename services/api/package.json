@@ -1,1 +1,8 @@
-{"name":"deploypier-github-lab","private":true,"type":"module","scripts":{"start":"node server.mjs"}}
+{
+  "name": "deploypier-ci-node-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.mjs", "build": "node build.mjs" },
+  "dependencies": { "is-number": "7.0.0" }
+}
