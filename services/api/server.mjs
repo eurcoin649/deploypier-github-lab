@@ -1,7 +1,7 @@
 import {createServer} from 'node:http';
 import {readFileSync} from 'node:fs';
 import isNumber from 'is-number';
-const revision=1;
+const revision=2;
 const dependencyOK=isNumber('42')&&!isNumber('DeployPier');
 let build={built:false};try{build=JSON.parse(readFileSync('build.json','utf8'));}catch{}
 createServer((req,res)=>{const path=new URL(req.url,'http://localhost').pathname;let code=200,data;
